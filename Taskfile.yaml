@@ -1,0 +1,17 @@
+version: '3'
+
+tasks:
+  plan:
+    desc: "terraform cloudへのログイン情報があればterraform planを実行する"
+    preconditions:
+      - test -f ${HOME}/.terraform.d/credentials.tfrc.json
+    cmds:
+      - terraform plan
+
+  apply:
+    desc: "terraform cloudへのログイン情報があればterraform applyを実行する"
+    preconditions:
+      - test -f ${HOME}/.terraform.d/credentials.tfrc.json
+    cmds:
+      - terraform apply
+

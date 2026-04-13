@@ -7,7 +7,6 @@ locals {
     "util.srv" = { value = "2600:1901:0:6d85::", comment = "my utility endpoint", proxied = false }
   }
   cname_recoreds = {
-    "blog"                     = { value = "cname.vercel-dns.com", comment = "blog on Vercel", proxied = false }
     "k16em.net"                = { value = "k16em.github.io", comment = "LP on GitHub Pages / using CNAME flattening", proxied = false }
     "www"                      = { value = "k16em.github.io", comment = "LP on GitHub Pages", proxied = false }
     "_acme-challenge.util.srv" = { value = "e103dfa20abbcf916c17dcce._acme.deno.dev", comment = "my utility endpoint", proxied = false }

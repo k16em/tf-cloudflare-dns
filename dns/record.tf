@@ -1,15 +1,12 @@
 locals {
   a_records = {
-    "util.srv"  = { value = "34.120.54.55", comment = "my utility endpoint", proxied = false }
     "localhost" = { value = "127.0.0.1", comment = "for local development env", proxied = false }
   }
   aaaa_records = {
-    "util.srv" = { value = "2600:1901:0:6d85::", comment = "my utility endpoint", proxied = false }
   }
   cname_recoreds = {
     "k16em.net"                = { value = "k16em.github.io", comment = "LP on GitHub Pages / using CNAME flattening", proxied = false }
     "www"                      = { value = "k16em.github.io", comment = "LP on GitHub Pages", proxied = false }
-    "_acme-challenge.util.srv" = { value = "e103dfa20abbcf916c17dcce._acme.deno.dev", comment = "my utility endpoint", proxied = false }
   }
   txt_records = {
     "_atproto"                        = { value = "did=did:plc:h3q4yrpualkpqes2zjn5xtbi", comment = "for bluesky" }
